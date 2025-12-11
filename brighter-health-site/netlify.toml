@@ -1,0 +1,19 @@
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[plugins]]
+  package = "@netlify/plugin-lighthouse"
+
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+
+# Netlify Forms notifications (email). These can be configured in UI,
+# but we can also set notifications here for initial wiring.
+[[plugins]]
+  package = "netlify-plugin-contextual-env"
+
+# Form level settings handled in UI for email notifications to two addresses.
